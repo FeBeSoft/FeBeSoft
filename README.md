@@ -39,9 +39,9 @@
 
 ## Philosophie / Philosophy
 
-Tous les logiciels FeBe sont **libres (GPL-3.0) et gratuits**, et le resteront. Le soutien sur Patreon sert uniquement à aider le développement.
+Tous les logiciels FeBe sont **libres (GPL-3.0) et gratuits**, et le resteront. Seule exception : l'Interface Charly, gratuite mais distribuée sans ses sources. Le soutien sur Patreon sert uniquement à aider le développement.
 
-*All FeBe software is free and open source (GPL-3.0), and will stay that way. Patreon support only helps development.*
+*All FeBe software is free and open source (GPL-3.0), and will stay that way. The only exception is the Charly Interface, free of charge but distributed without its source code. Patreon support only helps development.*
 
 ## Contact
 
